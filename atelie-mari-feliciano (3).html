@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ateliê | Mari Feliciano — Salão de Beleza em Criciúma</title>
+<meta name="description" content="Ateliê Mari Feliciano: salão de beleza de alto padrão em Criciúma, SC. Corte, coloração, mechas, escova, hidratação, penteados e maquiagem. Agende pelo WhatsApp." />
+<meta name="keywords" content="salão de beleza Criciúma, cabeleireiro Criciúma, coloração, mechas, penteados, maquiagem, Ateliê Mari Feliciano" />
+<meta name="author" content="Ateliê Mari Feliciano" />
+<link rel="canonical" href="https://ateliemarifeliciano.com.br/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:site_name" content="Ateliê | Mari Feliciano" />
+<meta property="og:title" content="Ateliê | Mari Feliciano — Realce sua beleza com quem entende do assunto" />
+<meta property="og:description" content="Atendimento personalizado, ambiente sofisticado e resultados que encantam. Agende seu horário em Criciúma pelo WhatsApp." />
+<meta property="og:url" content="https://ateliemarifeliciano.com.br/" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Ateliê | Mari Feliciano — Salão de Beleza em Criciúma" />
+<meta name="twitter:description" content="Atendimento personalizado, ambiente sofisticado e resultados que encantam." />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23111111'/%3E%3Ctext x='50' y='66' font-family='Georgia,serif' font-size='54' fill='%23C8A96A' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#111111',
+          paper: '#FFFFFF',
+          nude: '#F3E6DD',
+          nudedeep: '#E7D3C2',
+          gold: '#C8A96A',
+          golddeep: '#A8823D',
+          goldlight: '#E9DAB9',
+        },
+        fontFamily: {
+          display: ['"Cormorant Garamond"', 'serif'],
+          label: ['"Jost"', 'sans-serif'],
+          body: ['"Manrope"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<!-- Lucide icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+<!-- JSON-LD structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Ateliê | Mari Feliciano",
+  "telephone": "+5548998640470",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Gérson Luís Venson",
+    "addressLocality": "Criciúma",
+    "addressRegion": "SC",
+    "postalCode": "88812-385",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "16:00" }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#111111; --paper:#FFFFFF; --nude:#F3E6DD; --nudedeep:#E7D3C2;
+    --gold:#C8A96A; --golddeep:#A8823D; --goldlight:#E9DAB9;
+  }
+  *{ scroll-behavior: smooth; }
+  html{ -webkit-font-smoothing: antialiased; }
+  body{ font-family:'Manrope',sans-serif; background:var(--paper); color:var(--ink); overflow-x:hidden; }
+  h1,h2,h3,h4, .font-display{ font-family:'Cormorant Garamond',serif; }
+  .font-label{ font-family:'Jost',sans-serif; letter-spacing:.18em; }
+
+  ::selection{ background:var(--gold); color:var(--paper); }
+
+  /* focus visibility for accessibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{
+    outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px;
+  }
+
+  /* scroll progress thread */
+  #progress-thread{
+    position:fixed; top:0; left:0; height:2px; width:0%;
+    background: linear-gradient(90deg, var(--gold), var(--golddeep));
+    z-index:60; transition: width .08s linear;
+  }
+
+  /* reveal-on-scroll */
+  .reveal{ opacity:0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.16,.84,.44,1), transform .9s cubic-bezier(.16,.84,.44,1); }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+  .reveal-scale{ opacity:0; transform: scale(.94); transition: opacity 1s ease, transform 1s cubic-bezier(.16,.84,.44,1); }
+  .reveal-scale.in{ opacity:1; transform: scale(1); }
+  .stagger.in > *{ transition-delay: calc(var(--i,0) * 90ms); }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation: none !important; transition: none !important; }
+    .reveal, .reveal-scale{ opacity:1; transform:none; }
+  }
+
+  /* header */
+  header{ transition: background-color .5s ease, box-shadow .5s ease, padding .4s ease, border-color .5s ease; }
+  header.solid{ background:rgba(255,255,255,.92); backdrop-filter: blur(10px); box-shadow: 0 8px 30px -12px rgba(17,17,17,.12); border-bottom:1px solid rgba(200,169,106,.18); }
+
+  .nav-link{ position:relative; }
+  .nav-link::after{ content:''; position:absolute; left:0; bottom:-6px; width:0; height:1px; background:var(--gold); transition:width .35s cubic-bezier(.16,.84,.44,1); }
+  .nav-link:hover::after, .nav-link.active::after{ width:100%; }
+
+  /* buttons */
+  .btn-gold{ background:var(--ink); color:var(--nude); border:1px solid var(--ink); transition: all .45s cubic-bezier(.16,.84,.44,1); }
+  .btn-gold:hover{ background:var(--gold); border-color:var(--gold); color:var(--ink); transform: translateY(-2px); box-shadow:0 14px 30px -10px rgba(200,169,106,.55); }
+  .btn-outline{ background:transparent; border:1px solid rgba(255,255,255,.65); color:#fff; transition: all .45s cubic-bezier(.16,.84,.44,1); }
+  .btn-outline:hover{ background:rgba(255,255,255,.95); color:var(--ink); border-color:#fff; transform: translateY(-2px); }
+  .btn-outline-dark{ background:transparent; border:1px solid rgba(17,17,17,.25); color:var(--ink); transition: all .4s ease; }
+  .btn-outline-dark:hover{ background:var(--ink); color:var(--nude); border-color:var(--ink); }
+  .btn-whatsapp{ background:var(--gold); color:var(--ink); transition: all .45s cubic-bezier(.16,.84,.44,1); }
+  .btn-whatsapp:hover{ background:var(--golddeep); transform: translateY(-2px); box-shadow:0 16px 34px -12px rgba(168,130,61,.6); }
+
+  /* divider */
+  .divider{ width:64px; height:1px; background:var(--gold); position:relative; }
+  .divider::after{ content:''; position:absolute; left:50%; top:-2.5px; width:5px; height:5px; background:var(--gold); border-radius:999px; transform: rotate(45deg) translateX(-50%); }
+
+  /* watermark */
+  .watermark{ font-family:'Cormorant Garamond',serif; font-style:italic; color:var(--nudedeep); opacity:.55; user-select:none; pointer-events:none; line-height:.8; }
+
+  /* service card */
+  .service-card{ transition: transform .5s cubic-bezier(.16,.84,.44,1), box-shadow .5s ease, border-color .5s ease; }
+  .service-card:hover{ transform: translateY(-8px); box-shadow: 0 30px 60px -25px rgba(17,17,17,.22); border-color: var(--gold); }
+  .service-icon{ transition: transform .5s cubic-bezier(.16,.84,.44,1), background .5s ease; }
+  .service-card:hover .service-icon{ transform: rotate(-8deg) scale(1.08); background: var(--gold); color:#fff; }
+
+  /* why cards */
+  .why-card{ transition: all .5s cubic-bezier(.16,.84,.44,1); }
+  .why-card:hover{ background:var(--ink); }
+  .why-card:hover .why-title, .why-card:hover .why-text{ color:var(--nude); }
+  .why-card:hover .why-icon{ background:var(--gold); color:var(--ink); }
+
+  /* testimonial carousel */
+  #testi-track{ display:flex; transition: transform .7s cubic-bezier(.16,.84,.44,1); }
+  .testi-slide{ flex: 0 0 100%; }
+  @media(min-width:768px){ .testi-slide{ flex: 0 0 33.3333%; } }
+  .dot{ width:8px; height:8px; border-radius:999px; background:rgba(17,17,17,.2); transition: all .4s ease; cursor:pointer; }
+  .dot.active{ background:var(--gold); width:26px; }
+
+  /* mobile menu */
+  #mobile-menu{ transform: translateX(100%); transition: transform .55s cubic-bezier(.16,.84,.44,1); }
+  #mobile-menu.open{ transform: translateX(0); }
+
+  /* schedule row highlight */
+  .day-row.today{ background: var(--gold); color:#fff; }
+  .day-row.today .day-hours{ color:#fff; }
+
+  /* marquee-ish thin gold rule */
+  .hairline{ height:1px; background: linear-gradient(90deg, transparent, rgba(200,169,106,.5), transparent); }
+
+  .skip-link{ position:absolute; left:-999px; top:auto; }
+  .skip-link:focus{ left:1rem; top:1rem; z-index:200; background:var(--ink); color:var(--nude); padding:.6rem 1rem; border-radius:6px; }
+</style>
+</head>
+
+<body class="bg-white text-ink font-body antialiased">
+
+<a href="#main" class="skip-link font-label text-xs uppercase">Pular para o conteúdo</a>
+<div id="progress-thread"></div>
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+<header id="site-header" class="fixed top-0 left-0 w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20 lg:h-24">
+    <a href="#inicio" class="flex items-center gap-3 group">
+      <span class="w-11 h-11 rounded-full border border-gold flex items-center justify-center font-display text-xl text-gold group-hover:bg-gold group-hover:text-white transition-all duration-500">M</span>
+      <span class="font-display text-xl lg:text-2xl tracking-wide text-white transition-colors duration-500" id="logo-text">Ateliê <span class="text-gold">|</span> Mari Feliciano</span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-10 font-label text-[13px] uppercase text-white transition-colors duration-500" id="header-text" aria-label="Navegação principal">
+      <a href="#inicio" class="nav-link active">Início</a>
+      <a href="#servicos" class="nav-link">Serviços</a>
+      <a href="#galeria" class="nav-link">Instagram</a>
+      <a href="#avaliacoes" class="nav-link">Avaliações</a>
+      <a href="#contato" class="nav-link">Contato</a>
+    </nav>
+
+    <div class="flex items-center gap-4">
+      <a href="https://www.instagram.com/ateliemarifelicianoo/" target="_blank" rel="noopener" aria-label="Instagram"
+         id="header-instagram"
+         class="hidden lg:inline-flex w-11 h-11 rounded-full border border-white/40 items-center justify-center text-white hover:bg-gold hover:border-gold hover:text-ink transition-all duration-500">
+        <i data-lucide="instagram" class="w-4 h-4"></i>
+      </a>
+      <a href="https://wa.me/5548998640470?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Ateliê%20Mari%20Feliciano." target="_blank" rel="noopener"
+         class="hidden lg:inline-flex btn-gold font-label text-xs uppercase tracking-widest px-6 py-3 rounded-full">
+        Agendar Horário
+      </a>
+      <button id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-11 h-11 flex items-center justify-center rounded-full border border-white/40 text-white transition-colors duration-500">
+        <i data-lucide="menu" class="w-5 h-5" id="menu-icon"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div id="mobile-menu" class="fixed top-0 right-0 h-full w-[82%] max-w-sm bg-nude z-50 lg:hidden shadow-2xl flex flex-col">
+  <div class="flex items-center justify-between px-6 h-20 border-b border-ink/10">
+    <span class="font-display text-xl">Menu</span>
+    <button id="menu-close" aria-label="Fechar menu" class="w-10 h-10 flex items-center justify-center rounded-full border border-ink/15">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+  </div>
+  <nav class="flex flex-col gap-1 px-6 py-8 font-label uppercase text-sm tracking-widest" aria-label="Navegação móvel">
+    <a href="#inicio" class="mobile-link py-4 border-b border-ink/10">Início</a>
+    <a href="#servicos" class="mobile-link py-4 border-b border-ink/10">Serviços</a>
+    <a href="#galeria" class="mobile-link py-4 border-b border-ink/10">Instagram</a>
+    <a href="#avaliacoes" class="mobile-link py-4 border-b border-ink/10">Avaliações</a>
+    <a href="#contato" class="mobile-link py-4 border-b border-ink/10">Contato</a>
+  </nav>
+  <div class="px-6 mt-auto mb-10 space-y-3">
+    <a href="https://wa.me/5548998640470" target="_blank" rel="noopener" class="btn-gold w-full text-center block font-label text-xs uppercase tracking-widest px-6 py-4 rounded-full">Agendar Horário</a>
+    <a href="https://www.instagram.com/ateliemarifelicianoo/" target="_blank" rel="noopener" class="btn-outline-dark w-full text-center flex items-center justify-center gap-2 font-label text-xs uppercase tracking-widest px-6 py-4 rounded-full">
+      <i data-lucide="instagram" class="w-4 h-4"></i> @ateliemarifelicianoo
+    </a>
+  </div>
+</div>
+<div id="menu-overlay" class="fixed inset-0 bg-ink/40 z-40 hidden lg:hidden"></div>
+
+<main id="main">
+<!-- =====================================================
+     HERO
+===================================================== -->
+<section id="inicio" class="relative h-[100svh] min-h-[640px] w-full flex items-end overflow-hidden bg-ink">
+  <div class="absolute inset-0 bg-gradient-to-br from-ink via-ink to-[#1c1712]"></div>
+  <div class="absolute inset-0 opacity-[0.35]" style="background: radial-gradient(circle at 15% 20%, rgba(200,169,106,.35), transparent 45%), radial-gradient(circle at 85% 75%, rgba(200,169,106,.22), transparent 50%);"></div>
+  <span class="watermark absolute top-10 right-6 md:right-16 text-[9rem] md:text-[16rem] text-white/[0.05] select-none leading-none">M</span>
+  <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/45 to-ink/10"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 pb-24 lg:pb-32 w-full">
+    <p class="reveal font-label text-gold text-xs md:text-sm uppercase tracking-[0.35em] mb-6">Salão de beleza · Criciúma, SC</p>
+    <h1 class="reveal font-display text-white text-[2.6rem] leading-[1.08] sm:text-6xl lg:text-7xl max-w-3xl mb-6">
+      Realce sua beleza com quem entende do assunto.
+    </h1>
+    <p class="reveal text-nude/90 text-base md:text-lg max-w-xl mb-10 font-light">
+      Atendimento personalizado, ambiente sofisticado e resultados que encantam.
+    </p>
+    <div class="reveal flex flex-col sm:flex-row gap-4">
+      <a href="https://wa.me/5548998640470?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Ateliê%20Mari%20Feliciano."
+         target="_blank" rel="noopener"
+         class="btn-whatsapp font-label text-xs uppercase tracking-widest px-8 py-4 rounded-full inline-flex items-center justify-center gap-3">
+        <i data-lucide="message-circle" class="w-4 h-4"></i> Agendar pelo WhatsApp
+      </a>
+      <a href="#servicos" class="btn-outline font-label text-xs uppercase tracking-widest px-8 py-4 rounded-full inline-flex items-center justify-center gap-3">
+        Conheça nossos serviços <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+
+  <a href="#sobre" aria-label="Rolar para a próxima seção" class="hidden md:flex absolute bottom-8 right-8 lg:right-10 z-10 w-11 h-11 rounded-full border border-white/40 items-center justify-center text-white animate-bounce">
+    <i data-lucide="chevron-down" class="w-5 h-5"></i>
+  </a>
+</section>
+
+<!-- =====================================================
+     SOBRE
+===================================================== -->
+<section id="sobre" class="relative bg-white py-28 lg:py-36 overflow-hidden">
+  <span class="watermark absolute -top-6 left-1/2 -translate-x-1/2 text-[7rem] md:text-[11rem] whitespace-nowrap select-none">beleza</span>
+  <div class="relative max-w-3xl mx-auto px-6 text-center">
+    <p class="reveal font-label text-gold text-xs uppercase tracking-[0.35em] mb-5">Nossa essência</p>
+    <h2 class="reveal font-display text-4xl md:text-5xl mb-8">Bem-vinda ao Ateliê</h2>
+    <div class="reveal divider mx-auto mb-8"></div>
+    <p class="reveal text-ink/70 text-lg leading-relaxed font-light">
+      O Ateliê Mari Feliciano oferece uma experiência completa em beleza, priorizando qualidade, cuidado
+      e atendimento personalizado para que cada cliente se sinta única.
+    </p>
+  </div>
+</section>
+
+<!-- =====================================================
+     SERVIÇOS
+===================================================== -->
+<section id="servicos" class="bg-nude py-28 lg:py-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-xl mx-auto mb-16">
+      <p class="reveal font-label text-gold text-xs uppercase tracking-[0.35em] mb-5">O que oferecemos</p>
+      <h2 class="reveal font-display text-4xl md:text-5xl mb-6">Serviços</h2>
+      <p class="reveal text-ink/60 font-light">Técnicas refinadas e produtos profissionais para cada tipo de cabelo e ocasião.</p>
+    </div>
+
+    <div id="services-grid" class="stagger grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- cards injected by JS-friendly static markup below -->
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     INSTAGRAM
+===================================================== -->
+<section id="galeria" class="bg-nude py-28 lg:py-36 relative overflow-hidden">
+  <span class="watermark absolute -bottom-10 left-1/2 -translate-x-1/2 text-[7rem] md:text-[11rem] whitespace-nowrap select-none">@ateliê</span>
+  <div class="relative max-w-3xl mx-auto px-6 text-center">
+    <p class="reveal font-label text-gold text-xs uppercase tracking-[0.35em] mb-5">Nosso trabalho</p>
+    <h2 class="reveal font-display text-4xl md:text-5xl mb-6">Acompanhe no Instagram</h2>
+    <div class="reveal divider mx-auto mb-8"></div>
+    <p class="reveal text-ink/70 text-lg leading-relaxed font-light mb-10">
+      Todos os dias mostramos por lá os nossos cortes, colorações e transformações mais recentes.
+      Siga @ateliemarifelicianoo e acompanhe de perto o nosso trabalho.
+    </p>
+    <a href="https://www.instagram.com/ateliemarifelicianoo/" target="_blank" rel="noopener"
+       class="reveal btn-outline-dark inline-flex items-center gap-3 font-label text-xs uppercase tracking-widest px-8 py-4 rounded-full">
+      <i data-lucide="instagram" class="w-4 h-4"></i> Seguir @ateliemarifelicianoo
+    </a>
+  </div>
+</section>
+
+<!-- =====================================================
+     POR QUE ESCOLHER
+===================================================== -->
+<section id="porque" class="bg-ink py-28 lg:py-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-xl mx-auto mb-16">
+      <p class="reveal font-label text-gold text-xs uppercase tracking-[0.35em] mb-5">Diferenciais</p>
+      <h2 class="reveal font-display text-4xl md:text-5xl text-white mb-6">Por que escolher o Ateliê</h2>
+    </div>
+    <div id="why-grid" class="stagger grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- =====================================================
+     AVALIAÇÕES
+===================================================== -->
+<section id="avaliacoes" class="bg-nude py-28 lg:py-36 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-xl mx-auto mb-16">
+      <p class="reveal font-label text-gold text-xs uppercase tracking-[0.35em] mb-5">Depoimentos</p>
+      <h2 class="reveal font-display text-4xl md:text-5xl mb-6">O que dizem sobre nós</h2>
+    </div>
+
+    <div class="relative">
+      <div class="overflow-hidden">
+        <div id="testi-track"></div>
+      </div>
+      <button id="testi-prev" aria-label="Depoimento anterior" class="hidden md:flex absolute -left-4 lg:-left-14 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white items-center justify-center shadow-lg hover:bg-ink hover:text-white transition-colors">
+        <i data-lucide="chevron-left" class="w-5 h-5"></i>
+      </button>
+      <button id="testi-next" aria-label="Próximo depoimento" class="hidden md:flex absolute -right-4 lg:-right-14 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white items-center justify-center shadow-lg hover:bg-ink hover:text-white transition-colors">
+        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div id="testi-dots" class="flex justify-center gap-2 mt-10"></div>
+  </div>
+</section>
+
+<!-- =====================================================
+     LOCALIZAÇÃO
+===================================================== -->
+<section id="localizacao" class="bg-white py-28 lg:py-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal">
+      <p class="font-label text-gold text-xs uppercase tracking-[0.35em] mb-5">Onde estamos</p>
+      <h2 class="font-display text-4xl md:text-5xl mb-8">Estamos em Criciúma</h2>
+      <div class="divider mb-8"></div>
+      <ul class="space-y-5 text-ink/75 font-light text-lg">
+        <li class="flex items-start gap-4">
+          <i data-lucide="map-pin" class="w-5 h-5 text-gold mt-1 shrink-0"></i>
+          <span>Rua Gérson Luís Venson — Quarta Linha<br>Criciúma - SC · CEP 88812-385</span>
+        </li>
+        <li class="flex items-start gap-4">
+          <i data-lucide="phone" class="w-5 h-5 text-gold mt-1 shrink-0"></i>
+          <span>(48) 99864-0470</span>
+        </li>
+      </ul>
+      <a href="https://www.google.com/maps?q=Rua+Gérson+Luís+Venson,+Quarta+Linha,+Criciúma+-+SC,+88812-385" target="_blank" rel="noopener"
+         class="btn-outline-dark inline-flex items-center gap-3 mt-10 font-label text-xs uppercase tracking-widest px-7 py-4 rounded-full">
+        Ver rota no mapa <i data-lucide="navigation" class="w-4 h-4"></i>
+      </a>
+    </div>
+    <div class="reveal-scale rounded-2xl overflow-hidden shadow-2xl border border-nude h-[380px] lg:h-[460px]">
+      <iframe
+        title="Mapa de localização do Ateliê Mari Feliciano"
+        src="https://www.google.com/maps?q=Rua%20G%C3%A9rson%20Lu%C3%ADs%20Venson,%20Quarta%20Linha,%20Crici%C3%BAma%20-%20SC,%2088812-385&output=embed"
+        class="w-full h-full grayscale-[15%]" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     CONTATO + HORÁRIO
+===================================================== -->
+<section id="contato" class="bg-ink py-28 lg:py-36 relative overflow-hidden">
+  <span class="watermark absolute bottom-0 right-0 text-[8rem] md:text-[13rem] text-white/5 leading-none select-none">agende</span>
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-16">
+
+    <!-- Contato -->
+    <div class="reveal">
+      <p class="font-label text-gold text-xs uppercase tracking-[0.35em] mb-5">Fale conosco</p>
+      <h2 class="font-display text-4xl md:text-5xl text-white mb-6">Vamos agendar seu horário?</h2>
+      <p class="text-nude/70 font-light mb-10 max-w-md">Nossa equipe responde rapidinho pelo WhatsApp para tirar dúvidas e confirmar sua reserva.</p>
+
+      <div class="flex items-center gap-4 mb-10">
+        <span class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-gold"><i data-lucide="phone" class="w-5 h-5"></i></span>
+        <div>
+          <p class="font-label text-[11px] text-white/50 uppercase tracking-widest">Telefone</p>
+          <p class="text-white text-lg">(48) 99864-0470</p>
+        </div>
+      </div>
+
+      <a href="https://wa.me/5548998640470?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Ateliê%20Mari%20Feliciano."
+         target="_blank" rel="noopener"
+         class="btn-whatsapp w-full sm:w-auto inline-flex items-center justify-center gap-3 font-label text-xs uppercase tracking-widest px-8 py-4 rounded-full mb-8">
+        <i data-lucide="message-circle" class="w-4 h-4"></i> Conversar no WhatsApp
+      </a>
+
+      <div class="flex items-center gap-4">
+        <a href="https://wa.me/5548998640470" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-gold hover:border-gold hover:text-ink transition-colors"><i data-lucide="message-circle" class="w-4 h-4"></i></a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-gold hover:border-gold hover:text-ink transition-colors"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+        <a href="https://www.instagram.com/ateliemarifelicianoo/" target="_blank" rel="noopener" aria-label="Instagram" class="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-gold hover:border-gold hover:text-ink transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+
+    <!-- Mini form + horário -->
+    <div class="reveal">
+      <div class="bg-white/[0.04] border border-white/10 rounded-2xl p-8 mb-8">
+        <h3 class="font-display text-2xl text-white mb-6">Solicitar horário rápido</h3>
+        <form id="quick-form" class="space-y-4" novalidate>
+          <div>
+            <label for="qf-nome" class="font-label text-[11px] text-white/50 uppercase tracking-widest">Nome</label>
+            <input id="qf-nome" name="nome" type="text" required placeholder="Seu nome completo"
+              class="mt-2 w-full bg-transparent border border-white/20 rounded-lg px-4 py-3 text-white placeholder:text-white/30 focus:border-gold outline-none transition-colors" />
+          </div>
+          <div>
+            <label for="qf-servico" class="font-label text-[11px] text-white/50 uppercase tracking-widest">Serviço desejado</label>
+            <select id="qf-servico" name="servico" required
+              class="mt-2 w-full bg-ink border border-white/20 rounded-lg px-4 py-3 text-white focus:border-gold outline-none transition-colors">
+              <option value="">Selecione um serviço</option>
+              <option>Corte Feminino</option>
+              <option>Coloração</option>
+              <option>Mechas</option>
+              <option>Escova</option>
+              <option>Hidratação</option>
+              <option>Reconstrução</option>
+              <option>Penteados</option>
+              <option>Maquiagem</option>
+            </select>
+          </div>
+          <div>
+            <label for="qf-data" class="font-label text-[11px] text-white/50 uppercase tracking-widest">Data preferida</label>
+            <input id="qf-data" name="data" type="date"
+              class="mt-2 w-full bg-transparent border border-white/20 rounded-lg px-4 py-3 text-white focus:border-gold outline-none transition-colors" />
+          </div>
+          <button type="submit" class="btn-whatsapp w-full flex items-center justify-center gap-3 font-label text-xs uppercase tracking-widest px-8 py-4 rounded-full mt-2">
+            <i data-lucide="send" class="w-4 h-4"></i> Enviar via WhatsApp
+          </button>
+          <p class="text-white/35 text-xs font-light">Ao enviar, você será direcionada ao WhatsApp com sua solicitação preenchida.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- HORÁRIO -->
+  <div class="reveal relative max-w-4xl mx-auto px-6 lg:px-10 mt-8">
+    <div class="border-t border-white/10 pt-14">
+      <div class="text-center mb-10">
+        <p class="font-label text-gold text-xs uppercase tracking-[0.35em] mb-4">Horário de funcionamento</p>
+        <h3 class="font-display text-3xl text-white">Nós te esperamos</h3>
+      </div>
+      <div id="schedule-list" class="grid sm:grid-cols-2 gap-x-12 gap-y-1 max-w-2xl mx-auto"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+<footer class="bg-white border-t border-nude">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16 grid md:grid-cols-3 gap-10">
+    <div>
+      <a href="#inicio" class="flex items-center gap-3 mb-4">
+        <span class="w-10 h-10 rounded-full border border-gold flex items-center justify-center font-display text-lg text-gold">M</span>
+        <span class="font-display text-xl">Ateliê <span class="text-gold">|</span> Mari Feliciano</span>
+      </a>
+      <p class="text-ink/55 text-sm font-light max-w-xs">Elegância, cuidado e sofisticação em cada detalhe do seu visual.</p>
+    </div>
+
+    <div class="font-label text-xs uppercase tracking-widest">
+      <p class="text-ink/40 mb-4">Navegação</p>
+      <ul class="space-y-3 text-ink/70">
+        <li><a href="#inicio" class="hover:text-gold transition-colors">Início</a></li>
+        <li><a href="#servicos" class="hover:text-gold transition-colors">Serviços</a></li>
+        <li><a href="#galeria" class="hover:text-gold transition-colors">Instagram</a></li>
+        <li><a href="#avaliacoes" class="hover:text-gold transition-colors">Avaliações</a></li>
+        <li><a href="#contato" class="hover:text-gold transition-colors">Contato</a></li>
+      </ul>
+    </div>
+
+    <div class="font-label text-xs uppercase tracking-widest">
+      <p class="text-ink/40 mb-4">Contato</p>
+      <ul class="space-y-3 text-ink/70 normal-case font-body text-sm">
+        <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-gold"></i>(48) 99864-0470</li>
+        <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-gold mt-0.5"></i>Rua Gérson Luís Venson, Quarta Linha — Criciúma/SC</li>
+      </ul>
+      <div class="flex items-center gap-3 mt-5">
+        <a href="https://www.instagram.com/ateliemarifelicianoo/" target="_blank" rel="noopener" aria-label="Instagram" class="inline-flex w-10 h-10 rounded-full border border-ink/15 items-center justify-center hover:bg-ink hover:text-nude hover:border-ink transition-colors">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+        </a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="inline-flex w-10 h-10 rounded-full border border-ink/15 items-center justify-center hover:bg-ink hover:text-nude hover:border-ink transition-colors">
+          <i data-lucide="facebook" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="hairline"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <p class="text-ink/40 text-xs font-light">© <span id="year"></span> Ateliê Mari Feliciano. Todos os direitos reservados.</p>
+    <p class="text-ink/30 text-xs font-light">Criciúma - SC</p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button (mobile conversion aid) -->
+<a href="https://wa.me/5548998640470?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20no%20Ateliê%20Mari%20Feliciano."
+   target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"
+   class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-gold text-ink flex items-center justify-center shadow-2xl hover:bg-golddeep transition-colors">
+  <i data-lucide="message-circle" class="w-6 h-6"></i>
+</a>
+
+<script>
+/* ============ DATA ============ */
+const services = [
+  { icon:'scissors', title:'Corte Feminino', desc:'Cortes personalizados que valorizam o formato do rosto e o estilo de cada cliente.' },
+  { icon:'palette', title:'Coloração', desc:'Cores vibrantes e duradouras, com técnicas seguras para a saúde dos fios.' },
+  { icon:'sparkles', title:'Mechas', desc:'Iluminação natural ou contrastante, do clássico ao mais contemporâneo.' },
+  { icon:'wind', title:'Escova', desc:'Escova modeladora com acabamento liso, volumoso ou com movimento.' },
+  { icon:'droplets', title:'Hidratação', desc:'Tratamento profundo que devolve maciez, brilho e força aos cabelos.' },
+  { icon:'layers', title:'Reconstrução', desc:'Recuperação da fibra capilar danificada com ativos profissionais.' },
+  { icon:'crown', title:'Penteados', desc:'Penteados para eventos, formaturas e ocasiões especiais.' },
+  { icon:'brush', title:'Maquiagem', desc:'Make profissional que realça sua beleza natural para qualquer ocasião.' },
+];
+
+const whyUs = [
+  { icon:'heart-handshake', title:'Atendimento Personalizado', desc:'Cada visita é pensada de acordo com o seu estilo e necessidade.' },
+  { icon:'shield-check', title:'Produtos Profissionais', desc:'Trabalhamos com marcas premium reconhecidas no mercado.' },
+  { icon:'sofa', title:'Ambiente Aconchegante', desc:'Um espaço pensado para o seu conforto e bem-estar.' },
+  { icon:'graduation-cap', title:'Profissionais Qualificados', desc:'Equipe em constante atualização e aperfeiçoamento técnico.' },
+  { icon:'star', title:'Excelente Avaliação', desc:'Reconhecidas pela qualidade e cuidado em cada atendimento.' },
+  { icon:'smile', title:'Atendimento Humanizado', desc:'Cuidado, escuta e carinho em cada detalhe do seu atendimento.' },
+];
+
+const testimonials = [
+  { name:'Aline Mezzari', text:'Melhor salão de toda região, recomendo a todas.' },
+  { name:'Emanuela da Rosa Machado', text:'Espaço impecável e atendimento maravilhoso.' },
+  { name:'Tatiane Teixeira', text:'Meu cabelo ficou maravilhoso.' },
+];
+
+const schedule = [
+  { day:'Segunda-feira', hours:'09:00 às 18:00' },
+  { day:'Terça-feira', hours:'09:00 às 18:00' },
+  { day:'Quarta-feira', hours:'09:00 às 18:00' },
+  { day:'Quinta-feira', hours:'09:00 às 18:00' },
+  { day:'Sexta-feira', hours:'09:00 às 18:00' },
+  { day:'Sábado', hours:'09:00 às 16:00' },
+  { day:'Domingo', hours:'Fechado' },
+];
+
+/* ============ RENDER: SERVICES ============ */
+const servicesGrid = document.getElementById('services-grid');
+services.forEach((s,i)=>{
+  const waText = encodeURIComponent(`Olá! Gostaria de agendar um horário para ${s.title} no Ateliê Mari Feliciano.`);
+  const card = document.createElement('div');
+  card.className = 'reveal service-card bg-white rounded-2xl p-7 border border-transparent shadow-[0_10px_40px_-20px_rgba(17,17,17,0.15)]';
+  card.style.setProperty('--i', i);
+  card.innerHTML = `
+    <div class="service-icon w-14 h-14 rounded-full bg-nude flex items-center justify-center text-gold mb-6">
+      <i data-lucide="${s.icon}" class="w-6 h-6"></i>
+    </div>
+    <h3 class="font-display text-2xl mb-2">${s.title}</h3>
+    <p class="text-ink/55 text-sm font-light leading-relaxed mb-6">${s.desc}</p>
+    <a href="https://wa.me/5548998640470?text=${waText}" target="_blank" rel="noopener"
+       class="inline-flex items-center gap-2 font-label text-[11px] uppercase tracking-widest text-ink border-b border-gold pb-1 hover:text-gold transition-colors">
+      Agendar <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+    </a>`;
+  servicesGrid.appendChild(card);
+});
+
+/* ============ RENDER: WHY US ============ */
+const whyGrid = document.getElementById('why-grid');
+whyUs.forEach((w,i)=>{
+  const card = document.createElement('div');
+  card.className = 'reveal why-card bg-white/[0.03] border border-white/10 rounded-2xl p-8';
+  card.style.setProperty('--i', i);
+  card.innerHTML = `
+    <div class="why-icon w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-gold mb-6 transition-colors duration-500">
+      <i data-lucide="${w.icon}" class="w-5 h-5"></i>
+    </div>
+    <h3 class="why-title font-display text-2xl text-white mb-2 transition-colors duration-500">${w.title}</h3>
+    <p class="why-text text-white/50 text-sm font-light leading-relaxed transition-colors duration-500">${w.desc}</p>`;
+  whyGrid.appendChild(card);
+});
+
+/* ============ RENDER: TESTIMONIALS ============ */
+const testiTrack = document.getElementById('testi-track');
+const testiDots = document.getElementById('testi-dots');
+testimonials.forEach((t)=>{
+  const slide = document.createElement('div');
+  slide.className = 'testi-slide px-3';
+  slide.innerHTML = `
+    <div class="bg-white rounded-2xl p-9 h-full shadow-[0_20px_50px_-25px_rgba(17,17,17,0.2)] flex flex-col">
+      <i data-lucide="quote" class="w-7 h-7 text-gold mb-5"></i>
+      <div class="flex gap-1 mb-4 text-gold">
+        ${'<i data-lucide="star" class="w-4 h-4 fill-current"></i>'.repeat(5)}
+      </div>
+      <p class="text-ink/70 font-light italic font-display text-xl leading-relaxed mb-6 flex-1">"${t.text}"</p>
+      <p class="font-label text-[11px] uppercase tracking-widest text-ink/50">— ${t.name}</p>
+    </div>`;
+  testiTrack.appendChild(slide);
+});
+
+let testiIndex = 0;
+function slidesPerView(){ return window.innerWidth >= 768 ? 3 : 1; }
+function maxIndex(){ return Math.max(0, testimonials.length - slidesPerView()); }
+function renderDots(){
+  testiDots.innerHTML = '';
+  for(let i=0;i<=maxIndex();i++){
+    const d = document.createElement('button');
+    d.className = 'dot' + (i===testiIndex ? ' active' : '');
+    d.setAttribute('aria-label', `Ir para depoimento ${i+1}`);
+    d.addEventListener('click', ()=>{ testiIndex = i; updateCarousel(); });
+    testiDots.appendChild(d);
+  }
+}
+function updateCarousel(){
+  testiIndex = Math.min(testiIndex, maxIndex());
+  const pct = (100/slidesPerView()) * testiIndex;
+  testiTrack.style.transform = `translateX(-${pct}%)`;
+  renderDots();
+}
+document.getElementById('testi-prev').addEventListener('click', ()=>{ testiIndex = testiIndex<=0 ? maxIndex() : testiIndex-1; updateCarousel(); });
+document.getElementById('testi-next').addEventListener('click', ()=>{ testiIndex = testiIndex>=maxIndex() ? 0 : testiIndex+1; updateCarousel(); });
+window.addEventListener('resize', updateCarousel);
+updateCarousel();
+
+let autoplay = setInterval(()=>{ testiIndex = testiIndex>=maxIndex() ? 0 : testiIndex+1; updateCarousel(); }, 6000);
+document.getElementById('avaliacoes').addEventListener('mouseenter', ()=> clearInterval(autoplay));
+document.getElementById('avaliacoes').addEventListener('mouseleave', ()=>{ autoplay = setInterval(()=>{ testiIndex = testiIndex>=maxIndex() ? 0 : testiIndex+1; updateCarousel(); }, 6000); });
+
+/* ============ RENDER: SCHEDULE ============ */
+const scheduleList = document.getElementById('schedule-list');
+const todayIdx = (new Date().getDay() + 6) % 7; // Monday = 0
+schedule.forEach((s,i)=>{
+  const row = document.createElement('div');
+  row.className = `day-row flex items-center justify-between py-4 px-5 rounded-lg ${i===todayIdx ? 'today' : ''} ${i % 2 === 0 ? '' : ''}`;
+  row.innerHTML = `
+    <span class="font-label text-xs uppercase tracking-widest ${i===todayIdx ? 'text-white' : 'text-white/70'}">${s.day}</span>
+    <span class="day-hours text-sm font-light ${i===todayIdx ? 'text-white' : (s.hours==='Fechado' ? 'text-white/30' : 'text-white/60')}">${s.hours}</span>`;
+  scheduleList.appendChild(row);
+});
+
+/* ============ HEADER SCROLL STATE ============ */
+const header = document.getElementById('site-header');
+const logoText = document.getElementById('logo-text');
+const headerNav = document.getElementById('header-text');
+const menuBtnEl = document.getElementById('menu-btn');
+const headerInstagram = document.getElementById('header-instagram');
+function onScrollHeader(){
+  if(window.scrollY > 40){
+    header.classList.add('solid');
+    logoText.classList.remove('text-white'); logoText.classList.add('text-ink');
+    headerNav.classList.remove('text-white'); headerNav.classList.add('text-ink');
+    menuBtnEl.classList.remove('text-white','border-white/40'); menuBtnEl.classList.add('text-ink','border-ink/15');
+    headerInstagram.classList.remove('text-white','border-white/40'); headerInstagram.classList.add('text-ink','border-ink/15');
+  } else {
+    header.classList.remove('solid');
+    logoText.classList.add('text-white'); logoText.classList.remove('text-ink');
+    headerNav.classList.add('text-white'); headerNav.classList.remove('text-ink');
+    menuBtnEl.classList.add('text-white','border-white/40'); menuBtnEl.classList.remove('text-ink','border-ink/15');
+    headerInstagram.classList.add('text-white','border-white/40'); headerInstagram.classList.remove('text-ink','border-ink/15');
+  }
+  // progress thread
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+  document.getElementById('progress-thread').style.width = scrolled + '%';
+}
+document.addEventListener('scroll', onScrollHeader, { passive:true });
+onScrollHeader();
+
+/* ============ MOBILE MENU ============ */
+const menuBtn = document.getElementById('menu-btn');
+const menuClose = document.getElementById('menu-close');
+const mobileMenu = document.getElementById('mobile-menu');
+const menuOverlay = document.getElementById('menu-overlay');
+function openMenu(){ mobileMenu.classList.add('open'); menuOverlay.classList.remove('hidden'); menuBtn.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+function closeMenu(){ mobileMenu.classList.remove('open'); menuOverlay.classList.add('hidden'); menuBtn.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+menuBtn.addEventListener('click', openMenu);
+menuClose.addEventListener('click', closeMenu);
+menuOverlay.addEventListener('click', closeMenu);
+document.querySelectorAll('.mobile-link').forEach(a=> a.addEventListener('click', closeMenu));
+
+/* ============ ACTIVE NAV LINK ON SCROLL ============ */
+const sections = ['inicio','servicos','galeria','avaliacoes','contato'];
+const navLinks = document.querySelectorAll('#header-text .nav-link');
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      navLinks.forEach(l=>l.classList.remove('active'));
+      const link = document.querySelector(`#header-text .nav-link[href="#${entry.target.id}"]`);
+      if(link) link.classList.add('active');
+    }
+  });
+}, { rootMargin: '-50% 0px -45% 0px' });
+sections.forEach(id=>{ const el = document.getElementById(id); if(el) io.observe(el); });
+
+/* ============ SCROLL REVEAL ============ */
+const revealEls = document.querySelectorAll('.reveal, .reveal-scale');
+const revealIO = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('in');
+      revealIO.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(el=> revealIO.observe(el));
+
+/* ============ QUICK FORM -> WHATSAPP ============ */
+document.getElementById('quick-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  const nome = document.getElementById('qf-nome').value.trim();
+  const servico = document.getElementById('qf-servico').value;
+  const data = document.getElementById('qf-data').value;
+  let msg = `Olá! Meu nome é ${nome || '(nome)'}. Gostaria de agendar o serviço de ${servico || '(serviço)'} no Ateliê Mari Feliciano`;
+  if(data){ msg += ` para o dia ${data.split('-').reverse().join('/')}`; }
+  msg += '.';
+  window.open(`https://wa.me/5548998640470?text=${encodeURIComponent(msg)}`, '_blank');
+});
+
+/* ============ FOOTER YEAR ============ */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ============ ICONS ============ */
+lucide.createIcons();
+</script>
+</body>
+</html>
